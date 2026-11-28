@@ -1,0 +1,4 @@
+// ERRO LEXICO: o texto nao possui aspas duplas de fechamento.
+INICIO
+    ESCREVA "Ola, mundo
+FIM

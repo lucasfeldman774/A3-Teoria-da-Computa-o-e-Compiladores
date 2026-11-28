@@ -1,0 +1,6 @@
+// ERRO DE EXECUCAO: divisao por zero.
+INICIO
+    VAR inteiro x = 10
+    VAR inteiro y = 0
+    ESCREVA x / y
+FIM

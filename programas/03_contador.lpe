@@ -1,0 +1,11 @@
+// Demonstra a estrutura de repeticao ENQUANTO e atribuicao (<-).
+INICIO
+    VAR inteiro contador = 1
+
+    ENQUANTO contador <= 5 FACA
+        ESCREVA contador
+        contador <- contador + 1
+    FIMENQUANTO
+
+    ESCREVA "Fim da contagem"
+FIM

@@ -1,0 +1,7 @@
+// ERRO SINTATICO: a estrutura SE nao possui o bloco SENAO (obrigatorio).
+INICIO
+    VAR inteiro x = 5
+    SE x > 1 ENTAO
+        ESCREVA "maior que 1"
+    FIMSE
+FIM

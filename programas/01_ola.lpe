@@ -1,0 +1,4 @@
+// Programa minimo: apenas apresenta uma mensagem.
+INICIO
+    ESCREVA "Ola, mundo!"
+FIM

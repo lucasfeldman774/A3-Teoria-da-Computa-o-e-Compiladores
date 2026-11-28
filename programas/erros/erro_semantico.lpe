@@ -1,0 +1,5 @@
+// ERRO SEMANTICO: a variavel 'total' e usada antes de ser declarada.
+INICIO
+    VAR inteiro x = 10
+    ESCREVA total
+FIM

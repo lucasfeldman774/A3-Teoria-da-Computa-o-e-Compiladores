@@ -1,0 +1,19 @@
+// Demonstra operadores logicos e relacionais, variaveis logicas e estruturas aninhadas.
+INICIO
+    VAR inteiro idade = 0
+    VAR logico temCarteira = FALSO
+
+    ESCREVA "Idade:"
+    LEIA idade
+
+    SE idade >= 18 ENTAO
+        ESCREVA "Maior de idade"
+        SE idade >= 18 E temCarteira != VERDADEIRO ENTAO
+            ESCREVA "Pode tirar a carteira"
+        SENAO
+            ESCREVA "Ja possui carteira"
+        FIMSE
+    SENAO
+        ESCREVA "Menor de idade"
+    FIMSE
+FIM
