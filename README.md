@@ -131,4 +131,4 @@ Regras principais verificadas:
 - entrada de `LEIA` precisa ser compativel com o tipo da variavel;
 - variaveis tem escopo global, mas so possuem valor apos sua declaracao ser executada.
 
-\*Comando demo: .\oracleJdk-27\bin\java.exe -cp .\A3TCC\bin lpe.Main --demo
+
